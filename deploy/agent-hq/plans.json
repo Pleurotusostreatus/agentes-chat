@@ -1,0 +1,10 @@
+{
+  "chief": { "kind": "codex", "model": "auto" },
+  "engineer": { "kind": "codex", "model": "auto" },
+  "researcher": { "kind": "codex", "model": "auto" },
+  "critic": { "kind": "codex", "model": "auto" },
+  "strategist": { "kind": "claude_code", "model": "auto" },
+  "architect": { "kind": "claude_code", "model": "auto" },
+  "analyst": { "kind": "claude_code", "model": "auto" },
+  "auditor": { "kind": "claude_code", "model": "auto" }
+}

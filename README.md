@@ -1,3 +1,5 @@
+**Agent HQ fork** · [Private Linux setup, role imports and subscription connections](deploy/agent-hq/README.md) · [Work items](https://github.com/Pleurotusostreatus/agentes-chat/issues)
+
 <p align="center">
   <a href="https://agentes.chat"><img src="apps/web/public/favicon.svg" alt="agentes.chat" width="96"></a>
 </p>

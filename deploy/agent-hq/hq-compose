@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+if [ -x ../bin/compose ]; then
+    set -- ../bin/compose -p agent-hq -f docker-compose.yml -f runner.yml "$@"
+else
+    set -- docker compose -p agent-hq -f docker-compose.yml -f runner.yml "$@"
+fi
+exec "$@"
