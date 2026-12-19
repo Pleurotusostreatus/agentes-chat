@@ -8,5 +8,8 @@ RUN cd /opt/cli && npm install --no-audit --no-fund --ignore-scripts @openai/cod
 ENV PATH=/opt/cli/node_modules/.bin:${PATH}
 WORKDIR /home/node
 RUN node /opt/cli/node_modules/@anthropic-ai/claude-code/install.cjs && codex --version && claude --version
+# The slim runtime lacks a system CA bundle. Give native clients the pinned Node release's roots.
+RUN node -p "require('node:tls').rootCertificates.join('\\n')" > /opt/cli/ca.pem && test -s /opt/cli/ca.pem
+ENV SSL_CERT_FILE=/opt/cli/ca.pem
 ENTRYPOINT ["node", "/opt/runner.mjs"]
 CMD ["start"]
